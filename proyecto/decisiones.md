@@ -99,5 +99,8 @@ Elegí Neve porque es liviano, se ve bien en celular y me permite armar
 el hero, los servicios y la galería con bloques del editor, sin plugins
 nuevos.
 
-Cambio respecto al prototipo:
+Cambio respecto al prototipo
+
 Mostré 3 tipos de servicios en vez de 4 categorías ya que es lo que realmente quiero ofrecer.
+
+El home muestra 3 servicios: mega volumen, lifting y efecto anime.
