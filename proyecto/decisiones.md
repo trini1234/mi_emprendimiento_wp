@@ -84,3 +84,20 @@ gantt
 | Akismet exige plan de pago para un sitio comercial | Lo reemplazo por Antispam Bee, que es gratis | Al configurarlo, antes del 17 de noviembre |
 
 **Decisión:** Continúo con mi propuesta. Por ahora no hay cambios respecto de lo planteado: sigo con el tema propio lashbeauty-theme y con los 5 plugins elegidos (Yoast SEO, Forminator, Akismet, BackWPup y Modula). Si algo cambia, lo registro en la tabla de arriba.
+
+## ⭐ Mi tema (destacado)
+
+- **Tema:** Neve (camino 1: tema de WordPress)
+- **Obtenido de:** https://wordpress.org/themes/neve/
+- **Versión:** 4.2.20
+- **Probado hasta:** - WordPress 7.0.2 (versión con la que lo probé en mi sitio, funcionando sin errores)
+- **Costo:** gratuito, versión free
+- **Soporta lo que mi sitio necesita:** sitio de servicios, galería de resultados, formulario de contacto y página de inicio fija
+
+**Justificación:**
+Elegí Neve porque es liviano, se ve bien en celular y me permite armar
+el hero, los servicios y la galería con bloques del editor, sin plugins
+nuevos. Ya lo usaba en mi sitio, así que el tema declarado es el que
+está activo en producción. Su versión gratuita cubre menú, logo y
+página de inicio fija.
+
