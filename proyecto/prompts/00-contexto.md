@@ -2,7 +2,7 @@
 # Contexto del proyecto
 
 ## Mi emprendimiento
-Lash Beauty: servicios de extensiones de pestaña y lifting 
+Lash Beauty: servicios de extensiones de pestaña (mega volumen/efecto anime) y lifting 
 en Valparaíso, Chile. Vendo servicios (se reserva hora), no productos.
 
 ## Mi prototipo
