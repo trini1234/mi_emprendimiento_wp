@@ -97,7 +97,5 @@ gantt
 **Justificación:**
 Elegí Neve porque es liviano, se ve bien en celular y me permite armar
 el hero, los servicios y la galería con bloques del editor, sin plugins
-nuevos. Ya lo usaba en mi sitio, así que el tema declarado es el que
-está activo en producción. Su versión gratuita cubre menú, logo y
-página de inicio fija.
+nuevos.
 
