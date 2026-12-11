@@ -99,8 +99,11 @@ Elegí Neve porque es liviano, se ve bien en celular y me permite armar
 el hero, los servicios y la galería con bloques del editor, sin plugins
 nuevos.
 
-Cambio respecto al prototipo
+## Cambio respecto al prototipo
 
-Mostré 3 tipos de servicios en vez de 4 categorías ya que es lo que realmente quiero ofrecer.
-
-El home muestra 3 servicios: mega volumen, lifting y efecto anime.
+Mi prototipo de Stitch muestra una tienda con carrito, pero mi
+emprendimiento ofrece solo servicios de pestañas: Mega volumen, Efecto
+anime y Lifting. Por eso mantuve las mismas secciones y el mismo orden,
+pero las categorías de productos pasaron a 3 tipos de servicio, los
+productos destacados a servicios con botón "Reservar", y quité el envío
+y el descuento por compra porque no aplican.
