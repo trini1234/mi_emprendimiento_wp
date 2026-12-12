@@ -9,7 +9,7 @@
 ## Pantallazos
 
 ### Sitio en producción
-![Home en producción](home-produccion.png)
+![Home en producción](home-produccion.png.png)
 
 ### Sitio en Local
 No pude dejar mi sitio completo corriendo en Local. Instalé el programa
@@ -18,7 +18,7 @@ muestra un WordPress vacío con el tema por defecto. Sin embargo, los
 botones "WP Admin" y "Open site" de Local no abrían nada, así que no
 pude entrar al panel para instalar Neve ni traer mi home.
 
-![Sitio en Local](home-local.png)
+![Sitio en Local](home-local.png.png)
 
 ## Lighthouse (producción, modo móvil)
 
@@ -29,7 +29,7 @@ pude entrar al panel para instalar Neve ni traer mi home.
 | Buenas prácticas | 100 |
 | SEO | 100 |
 
-![Lighthouse](lighthouse-produccion.png)
+![Lighthouse](lighthouse-produccion.png.png)
 
 Nota: InfinityFree redirige la URL a `/?i=1`; no afecta la medición.
 
