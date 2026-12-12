@@ -39,3 +39,24 @@ gratuito (el aviso de WP-Cron indicaba que las tareas automáticas no
 corren). Probé también el respaldo de Softaculous, que no mostró la
 opción, y finalmente exporté la base de datos con phpMyAdmin:
 [ver respaldo](if0_43238252_wp796.sql.zip).
+
+## Reflexión
+
+Lo que más me costó fue acomodar bien los textos de las páginas, porque
+al principio se veían desordenados y muy pequeños. Con ayuda de la IA
+logré que se leyeran bien, también en el celular.
+Lo que más me gustó construir fue el home, porque pude elegir los colores
+y las imágenes que más me representaban: el rosado suave del hero, las
+fotos de mega volumen, efecto anime y lifting, y la galería de resultados.
+La IA me ayudó en la mayoría del proceso. Por ejemplo, con Lighthouse y
+con la optimización de las imágenes, y con ordenar el home en secciones
+parecidas a mi prototipo de Stitch.
+A veces me confundió con los nombres de herramientas y sitios.
+Entiendo bien cómo armar el home con bloques de WordPress y cómo crear
+menús y páginas. Lo que la IA me resolvió sin que lo entendiera del todo
+fueron los problemas técnicos del hosting, como el respaldo: BackWPup no
+inició por el WP-Cron y terminé exportando la base de datos con phpMyAdmin.
+Si empezara hoy, lo haría más profesional y con más detalles, y probaría
+Local desde el principio para no quedarme sin esa parte.
+Me gustó lo que creé y me gustaría continuar con este sitio en la etapa 2,
+haciéndolo más personalizado, con mi propio estilo y mis fotos de trabajos.
