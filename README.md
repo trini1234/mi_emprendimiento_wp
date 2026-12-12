@@ -120,7 +120,7 @@ Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md) (si hace
 
 - **(Herramienta):** para qué la usé y qué ajusté yo.
 
-- -## Respaldo
+ ## Respaldo
 Copia de seguridad de la base de datos del sitio, hecha el 11/12/2026
 con phpMyAdmin (BackWPup no inició en el hosting gratuito por WP-Cron):
 [Ver respaldo](proyecto/if0_43238252_wp796.sql.zip)
