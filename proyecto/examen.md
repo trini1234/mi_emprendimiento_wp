@@ -9,10 +9,13 @@
 ## Pantallazos
 
 ### Sitio en producción
-Nota: en este pantallazo de tamaño completo la foto del hero no se ve,
-porque la herramienta de captura de Chrome oculta las imágenes de carga
-diferida. En el sitio real sí se muestra, como se ve en la captura de
-Lighthouse.
+Nota: en este pantallazo de tamaño completo no se ven dos imágenes: la
+del círculo "Lifting" (sección "Elige tu servicio") y la de la tarjeta
+"Lifting" (sección "Nuestros servicios"). Las imágenes del sitio se
+cargan de forma diferida (lazy load) y la herramienta de captura de
+tamaño completo de Chrome no logra esperarlas, aunque lo intenté más de
+una vez. En el sitio real sí se muestran, como se puede comprobar al
+abrir la URL de producción.
 
 ![Home en producción](home-produccion.png)
 
