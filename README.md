@@ -83,7 +83,13 @@ usé phpMyAdmin. El respaldo incluye solo la base de datos; las imágenes
 
 - **Páginas:** Inicio, Nosotras, Blog, Contacto, Política de privacidad,
   Política de cookies.
-- **Entradas del blog:** [COMPLETAR: títulos de tus entradas]
+- **Entradas del blog:**
+  
+-Lifting de pestañas: qué es y qué beneficios tiene
+
+-Extensiones clásicas, híbridas o volumen: ¿cuál es para ti?
+
+-Cómo cuidar tus extensiones de pestañas para que duren más
 
 ## Cómo me organicé
 
