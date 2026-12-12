@@ -116,11 +116,12 @@ Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md) (si hace
 - **Plan de continuidad (etapa 2 de mi web):** [`plan-de-continuidad.md`](proyecto/plan-de-continuidad.md)
 - **Análisis de rendimiento con Lighthouse:** [`lighthouse.md`](proyecto/lighthouse.md)
 
--## Respaldo
+## Uso de IA
+
+- **(Herramienta):** para qué la usé y qué ajusté yo.
+
+- -## Respaldo
 Copia de seguridad de la base de datos del sitio, hecha el 11/12/2026
 con phpMyAdmin (BackWPup no inició en el hosting gratuito por WP-Cron):
 [Ver respaldo](proyecto/if0_43238252_wp796.sql.zip)
 
-## Uso de IA
-
-- **(Herramienta):** para qué la usé y qué ajusté yo.
