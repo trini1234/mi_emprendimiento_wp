@@ -21,9 +21,9 @@ Copia este contenido en un archivo `lighthouse.md` en la carpeta `proyecto/` de 
 | Buenas prácticas |100 |
 | SEO |100 |
 
-**Evidencia:** (captura del informe o enlace al resultado de PageSpeed Insights)
+**Evidencia:** 
 
-![Resultado de PageSpeed Insights](../proyecto/pagespedd.png)
+![Resultado de PageSpeed Insights](capturas/primer-pagespeed.png)
 
 ## 2. Análisis (1 pt)
 
