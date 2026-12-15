@@ -37,7 +37,7 @@ pude entrar al panel para instalar Neve ni traer mi home.
 | Buenas prácticas | 100 |
 | SEO | 100 |
 
-![Lighthouse](lighthouse-produccion.png)
+![Lighthouse](capturas/lighthouse-produccion.png)
 
 Nota: InfinityFree redirige la URL a `/?i=1`; no afecta la medición.
 
