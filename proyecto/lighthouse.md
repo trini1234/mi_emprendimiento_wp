@@ -1,7 +1,7 @@
 
 # Plantilla: `lighthouse.md`
 
-Copia este contenido en un archivo `lighthouse.md` en la carpeta `proyecto/` de tu repo y complétalo. Vale **3 puntos** en la Entrega final.
+
 
 ---
 
