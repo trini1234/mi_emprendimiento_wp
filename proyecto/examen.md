@@ -9,15 +9,9 @@
 ## Pantallazos
 
 ### Sitio en producción
-Nota: en este pantallazo de tamaño completo no se ven dos imágenes: la
-del círculo "Lifting" (sección "Elige tu servicio") y la de la tarjeta
-"Lifting" (sección "Nuestros servicios"). Las imágenes del sitio se
-cargan de forma diferida (lazy load) y la herramienta de captura de
-tamaño completo de Chrome no logra esperarlas, aunque lo intenté más de
-una vez. En el sitio real sí se muestran, como se puede comprobar al
-abrir la URL de producción.
 
-![Home en producción](capturas/home-produccion.png)
+
+![Home en producción](capturas/home-produccionn.png)
 
 ### Sitio en Local
 No pude dejar mi sitio completo corriendo en Local. Instalé el programa
