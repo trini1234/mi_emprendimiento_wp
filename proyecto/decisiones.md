@@ -1,6 +1,5 @@
 # Plantilla: `decisiones.md`
 
-Copia este contenido en un archivo `decisiones.md` en la carpeta `proyecto/` de tu repo y complétalo. Es la **Sumativa 2** (25 pts), y en el checkpoint (18 nov) lo corriges. Sin informe largo.
 
 ---
 
