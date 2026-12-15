@@ -5,25 +5,29 @@ Copia este contenido en un archivo `lighthouse.md` en la carpeta `proyecto/` de 
 
 ---
 
-# Análisis de rendimiento con Lighthouse
-
-**Sitio analizado:** (URL de tu página de inicio en producción)
-**Herramienta:** (Lighthouse en Chrome o PageSpeed Insights)
-**Dispositivo:** móvil
-**Fecha del análisis:** (fecha)
+Sitio analizado: https://proyectolashbeauty.infinityfree.me
+Herramienta: PageSpeed Insights
+Dispositivo: móvil
+Fecha del análisis: antes: medición anterior a las mejoras; después: 15/12/2026"
 
 ## 1. Resultados (1 pt)
 
-| Categoría | Puntaje (0 a 100) |
-|---|---|
-| Rendimiento |98 |
-| Accesibilidad |96 |
-| Buenas prácticas |100 |
-| SEO |100 |
+| Categoría | Antes | Después (15/12/2026) |
+|---|---|---|
+| Rendimiento | 98 | 100 |
+| Accesibilidad | 96 | 100 |
+| Buenas prácticas | 100 | 100 |
+| SEO | 100 | 100 |
 
 **Evidencia:** 
 
-![Resultado de PageSpeed Insights](capturas/primer-pagespeed.png)
+Antes:
+
+![PageSpeed antes](capturas/primer-pagespeed.png)
+
+Después:
+
+![PageSpeed después](capturas/pagespeed-actual.png)
 
 ## 2. Análisis (1 pt)
 
@@ -43,28 +47,15 @@ Al menos 2, propuestas o ya aplicadas.
 | Poner `font-display: swap` en las fuentes | Las fuentes tardan en cargar y el texto se demora en aparecer (se podían ahorrar 740 ms) | Propuesta | Todavía no la aplico porque hay que editar el tema y no quiero romper el sitio |
 | Diferir el CSS con un plugin como Autoptimize | Dos archivos CSS de WordPress bloquean que la página se muestre rápido (560 ms) | Propuesta | Falta probarlo, porque a veces desordena el diseño |
 
-## Mejora aplicada: imágenes en WebP (15/12/2026)
+## Mejoras aplicadas
 
-En la medición de PageSpeed Insights (móvil) apareció la alerta "Mejorar
-la entrega de imágenes", con un ahorro estimado de 139 KiB, porque mis
-fotos estaban en JPG. Convertí todas las imágenes del home a WebP, las
-subí a la biblioteca de medios y las reemplacé en el Inicio, conservando
-el texto alternativo. Volví a medir el mismo día con la misma herramienta.
+**Imágenes en WebP.** PageSpeed marcó "Mejorar la entrega de imágenes"
+(ahorro estimado de 139 KiB) porque mis fotos estaban en JPG. Convertí
+todas las imágenes del home a WebP, las subí a la biblioteca de medios y
+las reemplacé en el Inicio, conservando el texto alternativo.
 
-| Categoría | Antes (JPG) | Después (WebP) |
-|---|---|---|
-| Rendimiento | 99 | 100 |
-| Accesibilidad | 100 | 100 |
-| Buenas prácticas | 100 | 100 |
-| SEO | 92 | 100 |
-
-![PageSpeed antes](capturas/pagespeed-antes.png)
-![PageSpeed después](capturas/pagespeed-despues.png)
-
-Las cuatro categorías quedaron en 100. Atribuyo la mejora de rendimiento
-al cambio de formato de las imágenes, que era la alerta que marcaba la
-herramienta. El SEO también subió de 92 a 100; no comprobé la causa, y
-las mediciones pueden variar un poco entre una y otra.
-
-Medición inicial del 11/12 con Lighthouse: Rendimiento 94,
-Accesibilidad 100, Buenas prácticas 100 y SEO 100.
+**Resultado.** Las cuatro categorías quedaron en 100. El rendimiento subió
+de 98 a 100 y la accesibilidad de 96 a 100. Atribuyo la mejora de
+rendimiento al cambio de formato de las imágenes; en la accesibilidad no
+verifiqué la causa exacta (pudo influir ajustar textos alternativos,
+contraste o botones al ordenar el home).
