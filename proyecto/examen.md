@@ -26,7 +26,7 @@ muestra un WordPress vacío con el tema por defecto. Sin embargo, los
 botones "WP Admin" y "Open site" de Local no abrían nada, así que no
 pude entrar al panel para instalar Neve ni traer mi home.
 
-![Sitio en Local](home-local.png)
+![Sitio en Local](capturas/home-local.png)
 
 ## Lighthouse (producción, modo móvil)
 
