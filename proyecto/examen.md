@@ -17,7 +17,7 @@ tamaño completo de Chrome no logra esperarlas, aunque lo intenté más de
 una vez. En el sitio real sí se muestran, como se puede comprobar al
 abrir la URL de producción.
 
-![Home en producción](home-produccion.png)
+![Home en producción](capturas/home-produccion.png)
 
 ### Sitio en Local
 No pude dejar mi sitio completo corriendo en Local. Instalé el programa
