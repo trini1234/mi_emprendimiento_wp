@@ -43,4 +43,19 @@ Al menos 2, propuestas o ya aplicadas.
 | Poner `font-display: swap` en las fuentes | Las fuentes tardan en cargar y el texto se demora en aparecer (se podían ahorrar 740 ms) | Propuesta | Todavía no la aplico porque hay que editar el tema y no quiero romper el sitio |
 | Diferir el CSS con un plugin como Autoptimize | Dos archivos CSS de WordPress bloquean que la página se muestre rápido (560 ms) | Propuesta | Falta probarlo, porque a veces desordena el diseño |
 
-> No se evalúa que saques un puntaje alto, sino que entiendas qué mide Lighthouse y qué harías para mejorar. Reconoce los límites del hosting gratuito si influyen en tu resultado.
+## Segunda medición (15/12/2026)
+Volví a comprobar el sitio de producción con PageSpeed Insights (modo
+móvil) antes de entregar:
+
+| Categoría | Puntaje |
+|---|---|
+| Rendimiento | 99 |
+| Accesibilidad | 100 |
+| Buenas prácticas | 100 |
+| SEO | 92 |
+
+![PageSpeed](capturas/pagespeed-2026-12-15.png)
+
+Las cuatro categorías siguen en verde. El rendimiento subió respecto de la
+primera medición (94) y el SEO bajó de 100 a 92; es una medición hecha con
+otra herramienta y otro día.
