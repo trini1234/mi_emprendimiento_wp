@@ -30,7 +30,7 @@ y el descuento por compra porque no aplican.
 # Decisiones de mi sitio
 
 **Emprendimiento:** Brote
-**Fecha:** 25 de noviembre · **Última corrección:** (fecha)
+**Fecha:** 25 de noviembre · **Última corrección:** 15-12-2026
 
 ## 1. Plugins (10 pts)
 
