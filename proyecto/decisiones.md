@@ -56,7 +56,6 @@ Al menos **5 plugins**, cada uno vale 2 pts. **SEO** y **contacto** son obligato
 | 4 | Galería | Las fotos de trabajos antes/después son lo que más convence a una clienta, y usa Modula. |
 | 5 | Sobre mí | Genera confianza en quien hace el servicio, algo clave en un tratamiento tan cercano. |
 
-**Páginas que dejo para después:** tienda, carro de compras, pago, blog y preguntas frecuentes (fase posterior).
 
 ## 3. Plan del tema (5 pts)
 
