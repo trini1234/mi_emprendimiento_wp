@@ -43,19 +43,28 @@ Al menos 2, propuestas o ya aplicadas.
 | Poner `font-display: swap` en las fuentes | Las fuentes tardan en cargar y el texto se demora en aparecer (se podían ahorrar 740 ms) | Propuesta | Todavía no la aplico porque hay que editar el tema y no quiero romper el sitio |
 | Diferir el CSS con un plugin como Autoptimize | Dos archivos CSS de WordPress bloquean que la página se muestre rápido (560 ms) | Propuesta | Falta probarlo, porque a veces desordena el diseño |
 
-## Segunda medición (15/12/2026)
-Volví a comprobar el sitio de producción con PageSpeed Insights (modo
-móvil) antes de entregar:
+## Mejora aplicada: imágenes en WebP (15/12/2026)
 
-| Categoría | Puntaje |
-|---|---|
-| Rendimiento | 99 |
-| Accesibilidad | 100 |
-| Buenas prácticas | 100 |
-| SEO | 92 |
+En la medición de PageSpeed Insights (móvil) apareció la alerta "Mejorar
+la entrega de imágenes", con un ahorro estimado de 139 KiB, porque mis
+fotos estaban en JPG. Convertí todas las imágenes del home a WebP, las
+subí a la biblioteca de medios y las reemplacé en el Inicio, conservando
+el texto alternativo. Volví a medir el mismo día con la misma herramienta.
 
-![PageSpeed](/proyecto/pagespeed2.png)
+| Categoría | Antes (JPG) | Después (WebP) |
+|---|---|---|
+| Rendimiento | 99 | 100 |
+| Accesibilidad | 100 | 100 |
+| Buenas prácticas | 100 | 100 |
+| SEO | 92 | 100 |
 
-Las cuatro categorías siguen en verde. El rendimiento subió respecto de la
-primera medición (94) y el SEO bajó de 100 a 92; es una medición hecha con
-otra herramienta y otro día.
+![PageSpeed antes](capturas/pagespeed-antes.png)
+![PageSpeed después](capturas/pagespeed-despues.png)
+
+Las cuatro categorías quedaron en 100. Atribuyo la mejora de rendimiento
+al cambio de formato de las imágenes, que era la alerta que marcaba la
+herramienta. El SEO también subió de 92 a 100; no comprobé la causa, y
+las mediciones pueden variar un poco entre una y otra.
+
+Medición inicial del 11/12 con Lighthouse: Rendimiento 94,
+Accesibilidad 100, Buenas prácticas 100 y SEO 100.
