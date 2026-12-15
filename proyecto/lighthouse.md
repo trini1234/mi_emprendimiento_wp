@@ -54,7 +54,7 @@ móvil) antes de entregar:
 | Buenas prácticas | 100 |
 | SEO | 92 |
 
-![PageSpeed](capturas/pagespeed-2026-12-15.png)
+![PageSpeed](/proyecto/pagespeed2.png)
 
 Las cuatro categorías siguen en verde. El rendimiento subió respecto de la
 primera medición (94) y el SEO bajó de 100 a 92; es una medición hecha con
